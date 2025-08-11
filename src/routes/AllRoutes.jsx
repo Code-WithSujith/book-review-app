@@ -8,7 +8,7 @@ function AllRoutes() {
         <Route path="/" element={<BookList title="Home Page"/>}/>
         <Route path="/topRated" element={<BookList title="Top Rated Page"/>}/>
         <Route path="/popular" element={<BookList title="Popular Page"/>}/>
-        <Route path="/BookDetail" element={<BookDetails/>}/>
+        <Route path="/BookDetail" element={<BookDetails title="BookDetail"/>}/>
 
     </Routes>
     </>
